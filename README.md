@@ -38,13 +38,13 @@
 > *"Build something that ends up in enough people's daily routine that it stops feeling optional."*
 
 - 🎓 BCA @ **Maharishi University of Information Technology**, Lucknow
-- 🏢 Founder of **[Mhanth Innovation Studio](https://mhanth.club)** — an AI-first agency split into:
+- 🏢 Founder of **[Mhanth Innovation Studio](https://mhanth.in)** — an AI-first agency split into:
   - 🏛️ **Mhanth Agency** → client-facing product & AI services
   - 🔬 **Mhanth Labs** → in-house products built on our own time
 - ♻️ Creator of **Team TrashToTreasure** — hackathon-born, utility-first
 - 🧠 Lead Generator | Website Designer | Passionate Tech Enthusiast
 - 📍 Based in **Lucknow** | From **Gorakhpur**
-- 🌐 Web: [mhanth.club](https://mhanth.club)
+- 🌐 Web: [mhanth.in](https://mhanth.in)
 
 </td>
 <td valign="top" width="35%" align="center">
